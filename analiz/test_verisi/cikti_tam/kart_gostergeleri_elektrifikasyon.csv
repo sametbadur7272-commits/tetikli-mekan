@@ -1,0 +1,6 @@
+kart,gosterge,deger,kaynak
+elektrifikasyon,Seçilen çatı alanı (m²),9520.0,"İzmir ışınım 1.611,5 × 1,1 × 0,8 → 1.400 kWh/kWp (MEB 60 kWp ≈ 80–100 bin kWh kontrolü)"
+elektrifikasyon,Kurulu PV gücü (kWp),952.0,"kaplama=0.5, verim=0.2 kWp/m²"
+elektrifikasyon,Yıllık üretim – Varsayılan 1400 kWh/kWp (kWh),1332800.0,"İzmir ışınım 1.611,5 × 1,1 × 0,8 → 1.400 kWh/kWp (MEB 60 kWp ≈ 80–100 bin kWh kontrolü)"
+elektrifikasyon,Yıllık üretim – Duyarlılık 1400–1700 kWh/kWp (kWh),"1,332,800–1,618,400","İzmir ışınım 1.611,5 × 1,1 × 0,8 → 1.400 kWh/kWp (MEB 60 kWp ≈ 80–100 bin kWh kontrolü)"
+elektrifikasyon,Batarya kesinti kritik yükü (W),330.0,"varsayım (kesinti anı kritik yükleri: sensör, vana, pompa, LED)"

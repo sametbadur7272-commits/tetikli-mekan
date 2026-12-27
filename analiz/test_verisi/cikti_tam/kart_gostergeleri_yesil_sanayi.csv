@@ -1,0 +1,4 @@
+kart,gosterge,deger,kaynak
+yesil_sanayi,Depolamadan kurtarılan yıkıntı (ton),2794.8,alt katman=1693.8 m³ × 1.65 t/m³ (varsayım)
+yesil_sanayi,Çıkarılmayan doğal agrega (ton),2794.8,1:1 ikame varsayımı
+yesil_sanayi,İkincil CO2 (taşıma=16.0 km),UYARI: kazanç belirsiz (>14 km) | aralık %20-65,eşik=14 km (varsayım)

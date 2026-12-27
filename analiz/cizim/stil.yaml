@@ -1,0 +1,63 @@
+# BUCASU Çizim Araçları Ortak Stil ve Renk Paleti
+font: "Noto Sans"
+zemin: "#ffffff"
+cerceve: "#111111"
+
+palet:
+  ana: "#1e3a5f"
+  ikincil: "#0f766e"
+  su_kuru: "#38bdf8"
+  su_saganak: "#1d4ed8"
+  vurgulu: "#b91c1c"
+  notr: "#64748b"
+  # Semantik Pafta Renk Dili (Aşama 5)
+  su: "#0284c7"
+  doga: "#16a34a"
+  altyapi_enerji: "#ea580c"
+  insan_sosyal: "#7c3aed"
+  risk: "#dc2626"
+  zemin: "#94a3b8"
+
+tipler:
+  su_meydani:
+    etiket: "Su Meydanı"
+    dolgu: "#bae6fd"
+    kenar: "#0369a1"
+    kalinlik: 1.8
+    tarama: "tarama_su"
+    hatch: "--"
+  yagmur_bahcesi:
+    etiket: "Yağmur Bahçesi"
+    dolgu: "#bbf7d0"
+    kenar: "#15803d"
+    kalinlik: 1.6
+    tarama: "tarama_toprak"
+    hatch: ".."
+  gecirgen_kaplama:
+    etiket: "Geçirgen Kaplama"
+    dolgu: "#e2e8f0"
+    kenar: "#475569"
+    kalinlik: 1.4
+    tarama: "tarama_cakil"
+    hatch: "oo"
+  yeralti_depo:
+    etiket: "Yeraltı Depo"
+    dolgu: "#ddd6fe"
+    kenar: "#5b21b6"
+    kalinlik: 1.5
+    tarama: "tarama_beton"
+    hatch: "//"
+  biyo_hendek:
+    etiket: "Biyo-hendek"
+    dolgu: "#a7f3d0"
+    kenar: "#047857"
+    kalinlik: 1.6
+    tarama: "tarama_cakil"
+    hatch: "oo"
+  biyo_hendek_kademeli:
+    etiket: "Kademeli Biyo-hendek"
+    dolgu: "#99f6e4"
+    kenar: "#0f766e"
+    kalinlik: 1.6
+    tarama: "tarama_cakil"
+    hatch: "oo"

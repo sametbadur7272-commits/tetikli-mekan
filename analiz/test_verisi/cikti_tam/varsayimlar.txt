@@ -1,0 +1,127 @@
+=== kart_gostergeleri.py (2026-12-27 22:10:44) ===
+- Yeşil Sanayi: kurtarılan yıkıntı=0.0 ton | çıkarılmayan doğal agrega=0.0 ton | CO2 azaltım aralığı=%20-65 (varsayım).
+
+=== tepe_akis.py (2026-12-27 22:11:30) ===
+- Kirpich Tc = 2.73 dk, SCS Tip II (varsayım), Level-Pool öteleme (S_max = 2,045.0 m³, orifis çapı = 0.16 m, dt = 10.0 dk).
+- Özet: Tepe debi önce = 0.3341 m³/s -> sonra = 0.0364 m³/s (-%89.1) | Gecikme = +120.0 dk (Normal öteleme gecikmesi).
+
+=== uyari_suresi.py (2026-12-27 22:11:30) ===
+- Tahmin katmanı: MGM uyarısı = 6.0 saat (MGM erken uyarı süresi (varsayım, sahada doğrulanmalı)).
+- Sensör katmanı: Eğime bağlı yüzey akış hızı (TR-55, v = 6.196 * sqrt(S)); kapalı şebeke hariçtir. | Sensör akış süresi min/medyan/maks = 2.0 / 2.0 / 2.0 dk.
+
+=== butunlesme_tablosu.py (2026-12-27 22:11:31) ===
+- Toplam 4 müdahale öğesi için bütünleşme tablosu üretildi.
+- UYARI: Boş alan içeren öğeler: Okul Bahcesi Su Meydani: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi; Test Kademeli Biyo-Hendek: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi; Test Yeralti Depo: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi; Test Gecirgen Yol: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi
+
+=== guvenli_rota.py (2026-12-27 22:11:31) ===
+- Normal/güvenli hız = 4.5 km/sa, engelli hızı = 3.0 km/sa (maks eğim %8.0).
+- Gerçek rota özeti: Toplam bina = 7 | Ort. ek mesafe = +0.0 m (+0.00 dk) | Güvenli rotasız = 2 | Engelli rotasız = 2.
+
+=== kart_gostergeleri.py (2026-12-27 22:11:31) ===
+- Elektrifikasyon: çatı=9,520.0 m², kurulu=952.0 kWp | 1400 kWh/kWp=1,332,800 kWh (MEB 60 kWp≈80–100 bin kWh kontrolü); batarya yükü=330 W (varsayım).
+
+=== kart_gostergeleri.py (2026-12-27 22:11:31) ===
+- Sıfır Atık: yol=762.6 m -> 20 mazgal (kritik çakışma hücresi=20).
+
+=== kart_gostergeleri.py (2026-12-27 22:11:31) ===
+- Yeşil Sanayi: kurtarılan yıkıntı=2,794.8 ton | çıkarılmayan doğal agrega=2,794.8 ton | CO2 azaltım aralığı=%20-65 (varsayım).
+
+=== kart_gostergeleri.py (2026-12-27 22:11:31) ===
+- Su izi direkleri (1 nokta, 700 m): genel=1,550.0 (%100.0), 65+=170.5 (%100.0).
+
+=== maliyet.py (2026-12-27 22:11:32) ===
+- Birim maliyetler config.yaml'dan okundu (kaynak alanı zorunlu). Toplam tutulan = 925.5 m³ | Toplam maliyet = 3845443.69.
+
+=== tepe_akis.py (2026-12-27 22:12:29) ===
+- Kirpich Tc = 2.73 dk, SCS Tip II (varsayım), Level-Pool öteleme (S_max = 2,045.0 m³, orifis çapı = 0.16 m, dt = 10.0 dk).
+- Özet: Tepe debi önce = 0.3341 m³/s -> sonra = 0.0364 m³/s (-%89.1) | Gecikme = +120.0 dk (Normal öteleme gecikmesi).
+
+=== uyari_suresi.py (2026-12-27 22:12:29) ===
+- Tahmin katmanı: MGM uyarısı = 6.0 saat (MGM erken uyarı süresi (varsayım, sahada doğrulanmalı)).
+- Sensör katmanı: Eğime bağlı yüzey akış hızı (TR-55, v = 6.196 * sqrt(S)); kapalı şebeke hariçtir. | Sensör akış süresi min/medyan/maks = 2.0 / 2.0 / 2.0 dk.
+
+=== butunlesme_tablosu.py (2026-12-27 22:12:30) ===
+- Toplam 4 müdahale öğesi için bütünleşme tablosu üretildi.
+- UYARI: Boş alan içeren öğeler: Okul Bahcesi Su Meydani: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi; Test Kademeli Biyo-Hendek: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi; Test Yeralti Depo: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi; Test Gecirgen Yol: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi
+
+=== guvenli_rota.py (2026-12-27 22:12:30) ===
+- Normal/güvenli hız = 4.5 km/sa, engelli hızı = 3.0 km/sa (maks eğim %8.0).
+- Gerçek rota özeti: Toplam bina = 7 | Ort. ek mesafe = +0.0 m (+0.00 dk) | Güvenli rotasız = 2 | Engelli rotasız = 2.
+
+=== kart_gostergeleri.py (2026-12-27 22:12:30) ===
+- Elektrifikasyon: çatı=9,520.0 m², kurulu=952.0 kWp | 1400 kWh/kWp=1,332,800 kWh (MEB 60 kWp≈80–100 bin kWh kontrolü); batarya yükü=330 W (varsayım).
+
+=== kart_gostergeleri.py (2026-12-27 22:12:30) ===
+- Sıfır Atık: yol=762.6 m -> 20 mazgal (kritik çakışma hücresi=20).
+
+=== kart_gostergeleri.py (2026-12-27 22:12:30) ===
+- Yeşil Sanayi: kurtarılan yıkıntı=2,794.8 ton | çıkarılmayan doğal agrega=2,794.8 ton | CO2 azaltım aralığı=%20-65 (varsayım).
+
+=== kart_gostergeleri.py (2026-12-27 22:12:30) ===
+- Su izi direkleri (1 nokta, 700 m): genel=1,550.0 (%100.0), 65+=170.5 (%100.0).
+
+=== maliyet.py (2026-12-27 22:12:30) ===
+- Birim maliyetler config.yaml'dan okundu (kaynak alanı zorunlu). Toplam tutulan = 925.5 m³ | Toplam maliyet = 3845443.69.
+
+=== tepe_akis.py (2026-12-27 22:13:29) ===
+- Kirpich Tc = 2.73 dk, SCS Tip II (varsayım), Level-Pool öteleme (S_max = 2,045.0 m³, orifis çapı = 0.16 m, dt = 10.0 dk).
+- Özet: Tepe debi önce = 0.3341 m³/s -> sonra = 0.0364 m³/s (-%89.1) | Gecikme = +120.0 dk (Normal öteleme gecikmesi).
+
+=== uyari_suresi.py (2026-12-27 22:13:29) ===
+- Tahmin katmanı: MGM uyarısı = 6.0 saat (MGM erken uyarı süresi (varsayım, sahada doğrulanmalı)).
+- Sensör katmanı: Eğime bağlı yüzey akış hızı (TR-55, v = 6.196 * sqrt(S)); kapalı şebeke hariçtir. | Sensör akış süresi min/medyan/maks = 2.0 / 2.0 / 2.0 dk.
+
+=== butunlesme_tablosu.py (2026-12-27 22:13:29) ===
+- Toplam 4 müdahale öğesi için bütünleşme tablosu üretildi.
+- UYARI: Boş alan içeren öğeler: Okul Bahcesi Su Meydani: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi; Test Kademeli Biyo-Hendek: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi; Test Yeralti Depo: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi; Test Gecirgen Yol: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi
+
+=== guvenli_rota.py (2026-12-27 22:13:30) ===
+- Normal/güvenli hız = 4.5 km/sa, engelli hızı = 3.0 km/sa (maks eğim %8.0).
+- Gerçek rota özeti: Toplam bina = 7 | Ort. ek mesafe = +0.0 m (+0.00 dk) | Güvenli rotasız = 2 | Engelli rotasız = 2.
+
+=== kart_gostergeleri.py (2026-12-27 22:13:30) ===
+- Elektrifikasyon: çatı=9,520.0 m², kurulu=952.0 kWp | 1400 kWh/kWp=1,332,800 kWh (MEB 60 kWp≈80–100 bin kWh kontrolü); batarya yükü=330 W (varsayım).
+
+=== kart_gostergeleri.py (2026-12-27 22:13:30) ===
+- Sıfır Atık: yol=762.6 m -> 20 mazgal (kritik çakışma hücresi=20).
+
+=== kart_gostergeleri.py (2026-12-27 22:13:30) ===
+- Yeşil Sanayi: kurtarılan yıkıntı=2,794.8 ton | çıkarılmayan doğal agrega=2,794.8 ton | CO2 azaltım aralığı=%20-65 (varsayım).
+
+=== kart_gostergeleri.py (2026-12-27 22:13:30) ===
+- Su izi direkleri (1 nokta, 700 m): genel=1,550.0 (%100.0), 65+=170.5 (%100.0).
+
+=== maliyet.py (2026-12-27 22:13:30) ===
+- Birim maliyetler config.yaml'dan okundu (kaynak alanı zorunlu). Toplam tutulan = 925.5 m³ | Toplam maliyet = 3845443.69.
+
+=== tepe_akis.py (2026-12-27 22:15:23) ===
+- Kirpich Tc = 2.73 dk, SCS Tip II (varsayım), Level-Pool öteleme (S_max = 2,045.0 m³, orifis çapı = 0.16 m, dt = 10.0 dk).
+- Özet: Tepe debi önce = 0.3341 m³/s -> sonra = 0.0364 m³/s (-%89.1) | Gecikme = +120.0 dk (Normal öteleme gecikmesi).
+
+=== uyari_suresi.py (2026-12-27 22:15:23) ===
+- Tahmin katmanı: MGM uyarısı = 6.0 saat (MGM erken uyarı süresi (varsayım, sahada doğrulanmalı)).
+- Sensör katmanı: Eğime bağlı yüzey akış hızı (TR-55, v = 6.196 * sqrt(S)); kapalı şebeke hariçtir. | Sensör akış süresi min/medyan/maks = 2.0 / 2.0 / 2.0 dk.
+
+=== butunlesme_tablosu.py (2026-12-27 22:15:24) ===
+- Toplam 4 müdahale öğesi için bütünleşme tablosu üretildi.
+- UYARI: Boş alan içeren öğeler: Okul Bahcesi Su Meydani: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi; Test Kademeli Biyo-Hendek: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi; Test Yeralti Depo: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi; Test Gecirgen Yol: mekansal_islev, doga_temelli_bilesen, altyapi_bileseni, sorumlu_kurum, finansman_kaynagi
+
+=== guvenli_rota.py (2026-12-27 22:15:24) ===
+- Normal/güvenli hız = 4.5 km/sa, engelli hızı = 3.0 km/sa (maks eğim %8.0).
+- Gerçek rota özeti: Toplam bina = 7 | Ort. ek mesafe = +0.0 m (+0.00 dk) | Güvenli rotasız = 2 | Engelli rotasız = 2.
+
+=== kart_gostergeleri.py (2026-12-27 22:15:24) ===
+- Elektrifikasyon: çatı=9,520.0 m², kurulu=952.0 kWp | 1400 kWh/kWp=1,332,800 kWh (MEB 60 kWp≈80–100 bin kWh kontrolü); batarya yükü=330 W (varsayım).
+
+=== kart_gostergeleri.py (2026-12-27 22:15:24) ===
+- Sıfır Atık: yol=762.6 m -> 20 mazgal (kritik çakışma hücresi=20).
+
+=== kart_gostergeleri.py (2026-12-27 22:15:25) ===
+- Yeşil Sanayi: kurtarılan yıkıntı=2,794.8 ton | çıkarılmayan doğal agrega=2,794.8 ton | CO2 azaltım aralığı=%20-65 (varsayım).
+
+=== kart_gostergeleri.py (2026-12-27 22:15:25) ===
+- Su izi direkleri (1 nokta, 700 m): genel=1,550.0 (%100.0), 65+=170.5 (%100.0).
+
+=== maliyet.py (2026-12-27 22:15:25) ===
+- Birim maliyetler config.yaml'dan okundu (kaynak alanı zorunlu). Toplam tutulan = 925.5 m³ | Toplam maliyet = 3845443.69.
+

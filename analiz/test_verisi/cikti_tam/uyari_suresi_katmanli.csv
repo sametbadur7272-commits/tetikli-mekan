@@ -1,0 +1,3 @@
+uyari_katmani,birim,min_sure,medyan_sure,maks_sure,kaynak
+Tahmin Katmanı (MGM),saat,6.0,6.0,6.0,"MGM erken uyarı süresi (varsayım, sahada doğrulanmalı)"
+Sensör Katmanı (Akış Süresi),dakika,2.0,2.0,2.0,"Eğime bağlı yüzey akış hızı (TR-55, v = 6.196 * sqrt(S)); kapalı şebeke hariçtir."

@@ -1,0 +1,38 @@
+# Aşama 7'de Rhino/D5 renderları ile doldurulacak 4:3 çerçeve koordinatları (A1 mm: x 10-831, y 36-550)
+renderler:
+  RENDER_A:
+    pafta: "Pafta 2/2"
+    sayfa: 2
+    aciklama: "Aksonometrik: kuru gün / sağanak (Lise)"
+    x_mm: 450.0
+    y_mm: 350.0
+    w_mm: 240.0
+    h_mm: 180.0
+    en_boy: "4:3"
+  RENDER_B:
+    pafta: "Pafta 2/2"
+    sayfa: 2
+    aciklama: "Gece kırmızı alarm"
+    x_mm: 668.0
+    y_mm: 36.0
+    w_mm: 76.0
+    h_mm: 57.0
+    en_boy: "4:3"
+  RENDER_C:
+    pafta: "Pafta 2/2"
+    sayfa: 2
+    aciklama: "Sokak perspektifi"
+    x_mm: 752.0
+    y_mm: 36.0
+    w_mm: 76.0
+    h_mm: 57.0
+    en_boy: "4:3"
+  RENDER_D:
+    pafta: "Sunum Paftası"
+    sayfa: 3
+    aciklama: "Kuşbakışı çözüm"
+    x_mm: 562.0
+    y_mm: 315.0
+    w_mm: 212.0
+    h_mm: 159.0
+    en_boy: "4:3"

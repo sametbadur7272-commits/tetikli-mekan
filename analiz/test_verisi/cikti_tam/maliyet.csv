@@ -1,0 +1,5 @@
+ad,tur,alan_m2,tutulan_m3,birim,birim_maliyet,toplam_maliyet_TL,m3_basina_maliyet_TL,kaynak
+Okul Bahcesi Su Meydani,su_meydani,900.0,190.8,TL/m2,1025.28,922752.0,4836.23,"ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.435.1005"
+Test Kademeli Biyo-Hendek,biyo_hendek_kademeli,800.0,179.9,TL/m3,1112.63,242553.34,1348.27,"ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.125.1006"
+Test Yeralti Depo,yeralti_depo,900.0,181.7,TL/m3,91.18,116938.35,643.58,"ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.120.1001 (yalnız kazı)"
+Test Gecirgen Yol,gecirgen_kaplama,2500.0,373.1,TL/m2,1025.28,2563200.0,6870.01,"ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.435.1005"

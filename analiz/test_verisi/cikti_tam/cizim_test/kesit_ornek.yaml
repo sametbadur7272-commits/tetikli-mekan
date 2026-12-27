@@ -1,0 +1,43 @@
+baslik: "Deneme İki Bölmeli Hazne Kesiti (Uydurma)"
+genislik_m: 26.0
+durumlar: [kuru, saganak]
+katmanlar:
+  - ad: "Yüzey Pasif Bölme (Kum-Kompost)"
+    kalinlik_m: 0.35
+    tarama: ".."
+    renk: "#bbf7d0"
+    x_bas_m: 0.0
+    x_bit_m: 14.0
+  - ad: "Çakıl Yastık"
+    kalinlik_m: 0.30
+    tarama: "oo"
+    renk: "#e2e8f0"
+    x_bas_m: 0.0
+    x_bit_m: 26.0
+  - ad: "Tetikli Yeraltı Kaset Bölmesi"
+    kalinlik_m: 1.20
+    tarama: "++"
+    renk: "#ddd6fe"
+    x_bas_m: 14.0
+    x_bit_m: 26.0
+    durum_kuru: "bos"
+    durum_saganak: "dolu"
+su_seviyeleri:
+  kuru_gun_m: -0.45
+  saganak_m: 0.25
+siluetler:
+  - x_m: 3.0
+    tur: "agac_gorunusu"
+  - x_m: 8.5
+    tur: "insan_yetiskin"
+  - x_m: 10.5
+    tur: "insan_cocuk"
+  - x_m: 16.5
+    tur: "insan_tekerlekli_sandalye"
+semboller:
+  - x_m: 14.0
+    y_m: -0.4
+    ad: "vana"
+  - x_m: 24.0
+    y_m: -0.2
+    ad: "sensor"

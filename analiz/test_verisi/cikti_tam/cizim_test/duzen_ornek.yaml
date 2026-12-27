@@ -1,0 +1,48 @@
+pafta_no: "2/2"
+tarih: "10 Aralık 2026"
+kaynak_satiri: "Test pafta düzeni (12 sütunlu ızgara)"
+metinler:
+  - baslik: "Deneme Pafta Başlığı (48 pt)"
+    baslik_pt: 48
+    metin: "Kısa metin bloğu 1 (18 pt)."
+    metin_pt: 18
+    sutun_bas: 1
+    y_mm: 572
+    w_mm: 270
+    h_mm: 55
+  - baslik: ""
+    baslik_pt: 48
+    metin: "Kısa metin bloğu 2 (18 pt)."
+    metin_pt: 18
+    sutun_bas: 5
+    y_mm: 572
+    w_mm: 250
+    h_mm: 40
+  - baslik: ""
+    baslik_pt: 48
+    metin: "Kısa metin bloğu 3 (18 pt)."
+    metin_pt: 18
+    sutun_bas: 9
+    y_mm: 572
+    w_mm: 250
+    h_mm: 40
+gorseller:
+  - yol: "/home/claude/tetikli-mekan/analiz/test_verisi/cikti_tam/cizim_test/test_vaziyet.png"
+    baslik: "Ana Vaziyet"
+    ana_cizim: true
+    sutun_bas: 1
+    sutun_bit: 7
+    y_mm: 45
+    h_mm: 465
+  - yol: "/home/claude/tetikli-mekan/analiz/test_verisi/cikti_tam/cizim_test/test_kesit.png"
+    baslik: "Kesit 1-2"
+    sutun_bas: 8
+    sutun_bit: 12
+    y_mm: 285
+    h_mm: 225
+  - yol: "/home/claude/tetikli-mekan/analiz/test_verisi/cikti_tam/cizim_test/test_diyagram.png"
+    baslik: "Tetik Diyagramı"
+    sutun_bas: 8
+    sutun_bit: 12
+    y_mm: 45
+    h_mm: 215

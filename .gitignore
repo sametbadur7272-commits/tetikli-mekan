@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+cikti/
+test_verisi/cikti_tam/*.png

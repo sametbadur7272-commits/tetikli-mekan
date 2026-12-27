@@ -1,0 +1,2 @@
+BUCASU Çizim Kitaplığı Lisansı: CC0 1.0 Evrensel (Kamu Malı).
+Tüm semboller ve tarama desenleri altlik_uret.py tarafından sıfırdan vektör olarak çizilmiştir.

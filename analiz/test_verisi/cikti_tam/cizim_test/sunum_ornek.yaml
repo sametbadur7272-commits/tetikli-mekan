@@ -1,0 +1,5 @@
+slaytlar:
+  - baslik: "Slayt 1: Deneme Vaziyet"
+    gorsel: "/home/claude/tetikli-mekan/analiz/test_verisi/cikti_tam/cizim_test/test_vaziyet.png"
+  - baslik: "Slayt 2: Deneme Diyagram"
+    gorsel: "/home/claude/tetikli-mekan/analiz/test_verisi/cikti_tam/cizim_test/test_diyagram.png"

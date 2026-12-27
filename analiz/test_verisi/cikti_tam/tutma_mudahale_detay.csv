@@ -1,0 +1,5 @@
+ad,tur,alan_m2,ulasan_akis_m3,yuzey_m3,alt_katman_m3,birikim_suresi_saat,sizma_m3,toplam_kapasite_m3,bosalma_saat,bosalma_uyari
+Okul Bahcesi Su Meydani,su_meydani,900.0,190.8,450.0,94.5,14.1,190.8,190.8,14.1,Normal
+Test Kademeli Biyo-Hendek,biyo_hendek_kademeli,800.0,179.9,120.0,98.0,15.0,179.9,179.9,12.7,Normal
+Test Yeralti Depo,yeralti_depo,900.0,181.7,0.0,1282.5,0.0,0.0,181.7,999.0,UYARI: >48 sa (geçirimsiz/tahliye gerekli)
+Test Gecirgen Yol,gecirgen_kaplama,2500.0,373.1,50.0,218.8,9.9,373.1,373.1,5.0,Normal

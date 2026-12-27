@@ -1,0 +1,276 @@
+# BUCASU - Final Günü Analiz Araç Seti Yapılandırması
+# Tüm varsayılan parametreler ve veri yolları burada tanımlanır.
+
+genel:
+  crs_epsg: 5253
+  cikti_dizini: "cikti"
+  varsayimlar_dosyasi: "varsayimlar.txt"
+
+veri_yollari:
+  hucreler_gpkg: "veri/knde_aday_yaylacik_vrb_69_v1.gpkg"
+  hucreler_katman: "aday_69"
+  binalar_gpkg: "veri/knde_osm_v4.gpkg"
+  binalar_katman: "binalar"
+  yollar_gpkg: "veri/knde_osm_v5_erisim.gpkg"
+  yollar_katman: "yollar"
+  dem_tif: "veri/knde_dem_30m_5253.tif"
+  akis_tif: "veri/knde_akis_birikimi_v3.tif"
+  yesil_csv: "veri/knde_yesil_isi_ham_gostergeler_v2.csv"
+  nufus_csv: "veri/tetikli_nufus_maruziyet_v1.csv"
+  tuik_csv: "veri/knde_tuik_mahalle_nufus_2025_v1.csv"
+  puanlama_csv: "veri/knde_puanlama_referans_v1.csv"
+  mahalleler_gpkg: "veri/knde_buca_aday_mahalleler_5253_v1.gpkg"
+  mahalleler_katman: "mahalleler"
+
+betik1_akis_hacmi:
+  yagis_mm: 80.0  # Ana senaryo (kaynak: MGM, 29.01.2026, Buca, 24 saat)
+  yagis_kaynak: "MGM, 29.01.2026, Buca, 24 saat"
+  ikinci_senaryo_yagis_mm: 49.6  # İkinci senaryo (kaynak: MGM, 26-27.01.2026, Buca)
+  ikinci_senaryo_kaynak: "MGM, 26-27.01.2026, Buca"
+  hidrolojik_toprak_grubu: "C"
+  yol_genislik_m: 7.0
+  ia_katsayisi: 0.2
+  dis_havza_cn: 90  # Çalışma alanı dışındaki memba havzası için ortalama CN (TR-55 yoğun kentsel)
+  dem_tampon_m: 1000.0
+  cn_tablosu:  # Kaynak: USDA TR-55, Tablo 2-2a (C grubu; çatı/yol ayrı %100 geçirimsiz = 98, kalan alan geçirimli/yarı geçirimli)
+    cati_asfalt: 98
+    konut_avlusu: 86
+    park_yesil: 74
+    agaclik: 70
+    ciplak_bos: 86
+  toprak_grubu_fark:
+    A: -12
+    B: -6
+    C: 0
+    D: 4
+  vrb_mahalle_adi: "Vali Rahmi Bey"
+
+betik2_tutma_kapasitesi:
+  olay_suresi_saat: 24.0
+  olay_suresi_kaynak: "29.01.2026 MGM 24 saatlik olay"
+  onceki_doluluk_orani: 0.30  # --onceden_bosaltma kapalıyken önceki olaydan kalan doluluk (tipik değer, sahada doğrulanmalı)
+  bosalma_esik_saat: 48.0
+  bosalma_esik_okul_saat: 24.0  # Okul bahçesindeki su meydanı için hedef boşalma süresi (saat)
+  sizma_senaryolari_mm_saat:
+    dusuk: 0.0    # Zemin geçirimsiz / kil, yalnızca depolama (tipik değer, sahada doğrulanmalı)
+    orta: 15.0    # Orta geçirgen kentsel zemin (tipik değer, sahada doğrulanmalı)
+    yuksek: 40.0  # Yüksek geçirgen kumlu-çakıllı zemin (tipik değer, sahada doğrulanmalı)
+  turler:
+    su_meydani:
+      biriktirme_derinligi_m: 0.50
+      katman_kalinligi_m: 0.30
+      bosluk_orani: 0.35  # çakıl (tipik değer, sahada doğrulanmalı)
+      etkinlik: 0.90
+      kaynak: "tipik değer, sahada doğrulanmalı"
+    yagmur_bahcesi:
+      biriktirme_derinligi_m: 0.25
+      katman_kalinligi_m: 0.40
+      bosluk_orani: 0.35  # çakıl/filtre medyası (tipik değer, sahada doğrulanmalı)
+      etkinlik: 0.85
+      kaynak: "tipik değer, sahada doğrulanmalı"
+    gecirgen_kaplama:
+      biriktirme_derinligi_m: 0.02
+      katman_kalinligi_m: 0.25
+      bosluk_orani: 0.35  # çakıl alt temel (tipik değer, sahada doğrulanmalı)
+      etkinlik: 0.70
+      kaynak: "tipik değer, sahada doğrulanmalı"
+    yeralti_depo:
+      biriktirme_derinligi_m: 0.0
+      katman_kalinligi_m: 1.50
+      bosluk_orani: 0.95  # modüler kaset (tipik değer, sahada doğrulanmalı)
+      etkinlik: 0.95
+      kaynak: "tipik değer, sahada doğrulanmalı"
+    biyo_hendek:
+      biriktirme_derinligi_m: 0.30
+      katman_kalinligi_m: 0.35
+      bosluk_orani: 0.35  # çakıl (tipik değer, sahada doğrulanmalı)
+      etkinlik: 0.80
+      kaynak: "tipik değer, sahada doğrulanmalı"
+    biyo_hendek_kademeli:
+      biriktirme_derinligi_m: 0.30
+      set_yuksekligi_m: 0.30
+      set_araligi_m: 10.0
+      egim: 0.03
+      katman_kalinligi_m: 0.35
+      bosluk_orani: 0.35  # çakıl (tipik değer, sahada doğrulanmalı)
+      etkinlik: 0.85
+      kaynak: "tipik değer, sahada doğrulanmalı"
+    yesil_cati:
+      biriktirme_derinligi_m: 0.03
+      katman_kalinligi_m: 0.12
+      bosluk_orani: 0.35  # drenaj agregası (tipik değer, sahada doğrulanmalı)
+      etkinlik: 0.65
+      kaynak: "tipik değer, sahada doğrulanmalı"
+  gecirgen_kaplama_cn: 76
+  cakisma_hucre_sayisi: 6
+
+betik3_sensor_yerlesimi:
+  akis_esigi: 500.0
+  sensor_sayisi_k: 5
+  kapsama_yaricapi_m: 150.0
+
+betik4_uyari_kapsama:
+  sms_penetrasyon: 0.85
+  sms_kaynak: "varsayım (doğrulanmadı)"
+  muhtarlik_mesafe_m: 400.0
+  muhtarlik_kaynak: "varsayım (~5-6 dk yürüme mesafesi)"
+  bilgi_noktasi_sure_dk: 10.0
+  yurume_hizi_m_dk: 70.0
+  komsu_listesi_kapsama: 0.45
+  komsu_kaynak: "varsayım (doğrulanmadı)"
+  yas_65_arti_orani: 0.128
+  yas_65_arti_kaynak: "varsayım (İzmir %12,8, 2023, Kantik ve Ayhan 2025; Buca ilçe düzeyi TÜİK'te açık yayımlanmadığından)"
+
+betik5_pafta_gorsel:
+  dpi: 200
+  kaynak_notu: "Kaynak: Copernicus GLO-30 DEM, OSM (25.11.2026), TÜİK ADNKS 2025 | BUCASU"
+
+tepe_akis:
+  tasarim_yagis_dagilimi: "SCS Tip II (24 saat, varsayım)"
+  zaman_adimi_dk: 10.0
+  bosaltma_agzi_capi_m: 0.16  # Level-pool orifis boşaltma ağzı çapı (m, varsayım)
+  orifis_cd: 0.61
+  kisa_sureli_yagis_saat: 6.0  # A3 duyarlılık testi için yoğun sağanak süresi (varsayım)
+  varsayilan_akis_uzunlugu_m: 1200.0
+  varsayilan_egim: 0.03
+
+uyari_suresi:
+  mgm_uyari_suresi_saat: 6.0  # Tahmin katmanı: MGM erken uyarı süresi (saat, varsayım)
+  mgm_kaynak: "MGM erken uyarı süresi (varsayım, sahada doğrulanmalı)"
+  yuzey_akisi_k_m_s: 6.196  # USDA TR-55 kaplamalı yüzey sığ konsantre akış katsayısı (v = k * sqrt(S))
+  min_egim: 0.002
+  varsayim_notu: "Eğime bağlı yüzey akış hızı (TR-55, v = 6.196 * sqrt(S)); kapalı şebeke hariçtir."
+
+guvenli_rota:
+  yuksek_risk_ceza_carpani: 5.0
+  engelli_maks_egim_yuzde: 8.0
+  yurume_hizi_normal_km_saat: 4.5
+  yurume_hizi_engelli_km_saat: 3.0
+
+kart_gostergeleri:
+  elektrifikasyon:
+    panel_kaplama_orani: 0.50  # tipik değer, sahada doğrulanmalı
+    panel_verim_kwp_m2: 0.20
+    izmir_yillik_uretim_kwh_kwp: 1400.0  # İzmir ışınım 1.611,5 x 1,1 x 0,8 (~1.418, tutucu 1.400); MEB çatı GES 60 kWp ~ 80-100 bin kWh
+    duyarlilik_dusuk_kwh_kwp: 1400.0
+    duyarlilik_yuksek_kwh_kwp: 1700.0
+    kaynak: "İzmir ışınım 1.611,5 × 1,1 × 0,8 → 1.400 kWh/kWp (MEB 60 kWp ≈ 80–100 bin kWh kontrolü)"
+    batarya_yukleri_w:
+      sensor_w: 5.0
+      vana_w: 15.0
+      pompa_w: 250.0
+      led_aydinlatma_w: 60.0
+      kaynak: "varsayım (kesinti anı kritik yükleri: sensör, vana, pompa, LED)"
+  sifir_atik:
+    mazgal_araligi_m: 40.0  # tipik kentsel yol mazgal aralığı (varsayım)
+  yesil_sanayi:
+    agrega_yogunluk_ton_m3: 1.65  # geri kazanılmış agrega yoğunluğu (varsayım)
+    tasima_mesafesi_km: 10.0  # geri kazanım sahasından taşıma mesafesi (km, parametre)
+    maks_kazanc_mesafesi_km: 14.0  # 14 km üzeri taşıma için CO2 kazancı belirsiz uyarısı
+    co2_tasarruf_kg_ton: 12.0  # net CO2 tasarruf katsayısı (kg/ton, 14 km altı varsayım)
+    co2_azaltim_aralik_yuzde: "20-65"  # varsayım aralık (%)
+
+maliyet:
+  para_birimi: "TL"
+  csb_kalemleri:
+    beton_parke_tasi_dosenmesi:
+      poz: "15.435.1005"
+      tanim: "8 cm yüksekliğinde normal çimentolu buhar kürlü beton parke taşı ile döşeme kaplaması"
+      birim: "TL/m2"
+      deger: 1025.28
+      kaynak: "ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.435.1005"
+    makineyle_kazi:
+      poz: "15.120.1001"
+      tanim: "Makine ile yumuşak ve sert toprak kazılması (Serbest kazı)"
+      birim: "TL/m3"
+      deger: 91.18
+      kaynak: "ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.120.1001"
+    kirmatas_cakil_drenaj:
+      poz: "15.125.1006"
+      tanim: "Çakıl temin edilerek, drenaj yapılması"
+      birim: "TL/m3"
+      deger: 1112.63
+      kaynak: "ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.125.1006"
+    geotekstil_serilmesi:
+      poz: "15.245.1001"
+      tanim: "150 gr/m2 ağırlıkta geotekstil keçe serilmesi"
+      birim: "TL/m2"
+      deger: 64.48
+      kaynak: "ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.245.1001"
+    bitkisel_toprak_serilmesi:
+      poz: null
+      tanim: "Bitkisel toprak serilmesi (Aralık 2026 İnşaat PDF'inde bulunamadı)"
+      birim: "TL/m3"
+      deger: null
+      kaynak: "ÇŞİDB birim fiyat listesi, Aralık 2026 (kalem PDF'te bulunamadı)"
+    bordur:
+      poz: "15.435.1213"
+      tanim: "50 x 20 x 10 cm normal çimentolu buhar kürlü beton bordür döşenmesi"
+      birim: "TL/m"
+      deger: 360.19
+      kaynak: "ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.435.1213"
+  birim_maliyetler:
+    su_meydani:
+      birim: "TL/m2"
+      deger: 1025.28
+      kaynak: "ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.435.1005"
+    yagmur_bahcesi:
+      birim: "TL/m2"
+      deger: null  # Bitkisel toprak serilmesi kalemi PDF'te bulunamadığı için boş bırakıldı
+      kaynak: "ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.245.1001 + bitkisel toprak eksik"
+    gecirgen_kaplama:
+      birim: "TL/m2"
+      deger: 1025.28
+      kaynak: "ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.435.1005"
+    yeralti_depo:
+      birim: "TL/m3"
+      deger: 91.18  # Yalnızca makineyle kazı kalemi; modüler kaset teklifi ayrıca eklenecek
+      kaynak: "ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.120.1001 (yalnız kazı)"
+    biyo_hendek:
+      birim: "TL/m3"
+      deger: 1112.63
+      kaynak: "ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.125.1006"
+    biyo_hendek_kademeli:
+      birim: "TL/m3"
+      deger: 1112.63
+      kaynak: "ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.125.1006"
+    yesil_cati:
+      birim: "TL/m2"
+      deger: 64.48  # Yalnızca geotekstil serilmesi alt bileşeni; tam yeşil çatı piyasa teklifi eklenecek
+      kaynak: "ÇŞİDB birim fiyat listesi, Aralık 2026, poz 15.245.1001 (yalnız geotekstil)"
+  varsayim_kalemleri:
+    bitkisel_toprak:
+      birim: "TL/m3"
+      deger: 450.0
+      kaynak: "birim fiyatı varsayım (Aralık 2026 ÇŞİDB PDF'inde bulunamadı)"
+    sensor:
+      birim: "TL/adet"
+      deger: 18500.0
+      kaynak: "birim fiyatı varsayım (ultrasonik su seviyesi sensörü + telemetri)"
+    vana:
+      birim: "TL/adet"
+      deger: 12000.0
+      kaynak: "birim fiyatı varsayım (kontrollü boşaltma vanası)"
+    pano:
+      birim: "TL/adet"
+      deger: 9500.0
+      kaynak: "birim fiyatı varsayım (saha bilgi/kontrol panosu)"
+  kiyas:
+    ad: "Benthemplein (Rotterdam)"
+    maliyet_eur: 4500000
+    hacim_m3: 1750
+    not: "Benthemplein ~4,5 M€ / ~1.750 m³"
+
+kim_yapar_kim_oder:
+  okul:
+    kim_yapar: "Buca Belediyesi uygular, MEB ile işletme protokolü"
+    kim_oder: "İLBANK–Dünya Bankası kredisi, YİDEP eylemi"
+  park:
+    kim_yapar: "Buca Belediyesi Park ve Bahçeler"
+    kim_oder: "İLBANK–Dünya Bankası kredisi, YİDEP eylemi + belediye bütçesi"
+  otopark:
+    kim_yapar: "Buca Belediyesi, İZSU bağlantısı"
+    kim_oder: "İLBANK–Dünya Bankası kredisi, YİDEP eylemi"
+  varsayilan:
+    kim_yapar: "Buca Belediyesi"
+    kim_oder: "İLBANK–Dünya Bankası kredisi, YİDEP eylemi"

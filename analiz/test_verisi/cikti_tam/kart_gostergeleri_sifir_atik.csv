@@ -1,0 +1,4 @@
+kart,gosterge,deger,kaynak
+sifir_atik,Akış koridoru yol uzunluğu / temizlik rotası (m),762.6,OSM yollar
+sifir_atik,Tahmini mazgal sayısı,20.0,mazgal aralığı=40.0 m (varsayım)
+sifir_atik,Kritik mazgal (akış hattı ∩ çakışma hücresi),20.0,akış hattı ∩ çakışma hücresi
