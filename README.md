@@ -10,7 +10,8 @@ Buca'da ani sağanak selini mahallede tutan ve erken uyaran öneri. **KentFest 2
 
 | Klasör | Ne var |
 |---|---|
-| `ikiz/` | Tek dosyalık 3B sel ikizi: mevcut durum ile proje, aynı yağmurda yan yana |
+| `ikiz/` | Tek dosyalık 3B sel ikizi: mevcut durum ile proje, aynı yağmurda yan yana. Yağış ve altyapı ayarlarını değiştirince tarayıcıda yeniden hesaplar |
+| `cozucu/` | Açık kaynak sel çözücüsü: girdi verisi, komut satırı, 6 test |
 | `analiz/` | Akış hacmi, su tutma, sensör yeri, uyarı süresi, güvenli rota ve maliyet betikleri; Buca verisi ve 14 test |
 | `gorsel/` | Yarışma paftaları |
 
@@ -19,11 +20,17 @@ cd analiz
 pip install -r requirements.txt
 python -m pytest -q tests
 python hepsini_calistir.py --yagis-mm 80 --sensor-sayisi 6
+
+# Sel çözücüsü (Node 18+, ek paket gerekmez)
+cd ../cozucu
+node hesapla.js --yagis 120 --sure 60 --proje
+node hesapla.js --karsilastir
+node --test test.js
 ```
 
 ## Sınırlılıklar
 
-- İkiz, 60 dakikada 80 mm yağmurun **kayıtlı** sonucunu gösterir. Sonucu hesaplayan çözücünün kaynağı bu depoda yok.
+- İkiz açılışta yarışmada sunulan **kaydı** gösterir. O kaydı hesaplayan ilk çözücünün kaynağı elde yok. `cozucu/`, ikizde anlatılan aynı yöntemin **yeniden yazımıdır**; sonuçlar yakın ama birebir aynı değil (karşılaştırma: `cozucu/README.md`).
 - Boru ağı ve mahalle dışından gelen akış ikizde yok; mazgal yerleri varsayım.
 - Sel yöntemi tek bir olayla (Gaziemir, Akçay Caddesi) karşılaştırıldı. Sonuçlar ön analizdir, resmî uyarı için kullanılamaz.
 

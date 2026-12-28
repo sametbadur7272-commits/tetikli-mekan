@@ -1,0 +1,17 @@
+{
+ "mevcut": {
+  "en_genis_sel_alani_m2": 24784.0,
+  "akisa_gecen_m3": 37094,
+  "kenardan_cikan_m3": 13605,
+  "mazgala_giren_m3": 8271,
+  "en_derin_m": 4.55
+ },
+ "proje": {
+  "en_genis_sel_alani_m2": 19440.0,
+  "akisa_gecen_m3": 27086,
+  "kenardan_cikan_m3": 8282,
+  "mazgala_giren_m3": 6991,
+  "en_derin_m": 3.34,
+  "hazneye_giren_m3": 2875
+ }
+}
